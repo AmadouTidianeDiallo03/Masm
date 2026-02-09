@@ -1,0 +1,5 @@
+500
+LOAD A, 5
+ADD A, 10
+STORE A, 100
+END
